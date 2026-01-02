@@ -1,0 +1,21 @@
+ <!DOCTYPE html>
+<html>
+<body>
+
+<button id="btn">Click Me</button>
+<input id="box" placeholder="Press a key">
+
+<script>
+function show() {
+  alert("Button clicked");
+}
+
+btn.addEventListener("click", show);       
+box.addEventListener("keydown", () => {
+  console.log("Key pressed");              
+});
+
+</script>
+
+</body>
+</html>
